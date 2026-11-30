@@ -1,11 +1,11 @@
 // Contenido de la landing. Todo el texto comercial vive acá para editarlo sin tocar componentes.
 
-export const PROJECT_TYPES = ['Landing Page', 'Web institucional', 'E-commerce', 'Automatización', 'Web + automatizaciones', 'Otro'];
+export const PROJECT_TYPES = ['Landing Page', 'Web institucional', 'App para tu negocio', 'E-commerce', 'Automatización', 'Web + automatizaciones', 'Otro'];
 
 export const SERVICES = [
   { number: '01', name: 'Landing pages', detail: 'Páginas enfocadas en presentar una oferta y generar consultas o registros.', type: 'Landing Page', glyph: '↗' },
   { number: '02', name: 'Sitios web', detail: 'Webs profesionales, responsive y adaptadas a la identidad de cada negocio.', type: 'Web institucional', glyph: '⌘' },
-  { number: '03', name: 'E-commerce', detail: 'Tiendas online con catálogo, carrito y procesos de compra según las necesidades del proyecto.', type: 'E-commerce', glyph: '◇' },
+  { number: '03', name: 'Apps para negocios', detail: 'Apps que se instalan en el celular para turnos, reservas, torneos o pedidos, publicadas en Google Play.', type: 'App para tu negocio', glyph: '◇' },
   { number: '04', name: 'Automatizaciones', detail: 'Integraciones, formularios, seguimiento de contactos y procesos automatizados.', type: 'Automatización', glyph: '∞' },
 ];
 
@@ -29,12 +29,12 @@ export const CATEGORIES = [
   { id: 'all', label: 'Todos' },
   { id: 'negocios', label: 'Negocios y servicios' },
   { id: 'landings', label: 'Landing pages y embudos' },
-  { id: 'ecommerce', label: 'E-commerce' },
+  { id: 'apps', label: 'Apps' },
 ];
 
 /**
  * PROYECTOS. Cada proyecto acepta:
- *   category: 'negocios' | 'landings' | 'ecommerce'
+ *   category: 'negocios' | 'landings' | 'apps'
  *   name, business (tipo de negocio), problem (qué buscaba resolver), built (qué desarrollé)
  *   tech: ['React', ...]
  *   image: '/projects/nombre.webp' → captura o poster del video (archivos en /public/projects/)
@@ -47,7 +47,7 @@ export const CATEGORIES = [
  */
 export const PROJECTS = [
   {
-    id: 'turnos-peluqueria', category: 'negocios',
+    id: 'turnos-peluqueria', category: 'apps',
     name: 'Turnos para peluquería',
     business: 'App de reservas para peluqueros y barberos independientes',
     problem: 'Dejar de coordinar turnos por mensajes: que el cliente reserve solo y que el peluquero maneje su agenda, las cancelaciones y los huecos libres sin perder tiempo.',
@@ -57,7 +57,7 @@ export const PROJECTS = [
     url: 'https://turnos-peluqueria-one.vercel.app/demo/', repo: 'https://github.com/RubenEduardoG/turnos-peluqueria',
   },
   {
-    id: 'canchita', category: 'negocios',
+    id: 'canchita', category: 'apps',
     name: 'Canchita',
     business: 'App para torneos de fútbol amateur · en producción con La Esquina Torneo Femenino',
     problem: 'Los torneos amateur se organizan por WhatsApp: la tabla circula como foto, los resultados se pierden y el organizador arma las planillas a mano cada fecha.',
