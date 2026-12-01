@@ -71,7 +71,7 @@ export const PROJECTS = [
     name: 'Invierte Mérida',
     business: 'Asesora de inversión inmobiliaria en preventa (Mérida, México)',
     problem: 'Convertir el tráfico de Meta Ads en citas por videollamada, con seguimiento automático de cada lead y sin perder los contactos que ya tenía en otra plataforma.',
-    built: 'Landing con video de ventas, encuesta de calificación y agenda con Google Meet en GoHighLevel. Medición con Google Tag Manager y Pixel de Meta, WhatsApp Business API con 13 plantillas aprobadas por Meta, 5 automatizaciones de seguimiento y migración de 370 contactos al CRM.',
+    built: 'Landing con video de ventas, encuesta de calificación y agenda con Google Meet en GoHighLevel. Medición con Google Tag Manager y Pixel de Meta, WhatsApp Business API con 13 plantillas aprobadas por Meta, 5 automatizaciones de seguimiento, migración de 370 contactos al CRM y un panel de seguimiento en Dashboards de GoHighLevel para que el equipo consulte sus métricas sin ayuda técnica.',
     tech: ['GoHighLevel', 'WhatsApp Business API', 'Meta Ads', 'Google Tag Manager'],
     image: '/projects/invierte-merida.webp', imageAlt: 'Captura de la landing Invierte en el norte de Mérida, de BOSCO Departamentos, con el video de ventas',
     url: 'https://inviertemerida.com/',
