@@ -53,7 +53,7 @@ export const PROJECTS = [
     problem: 'Dejar de coordinar turnos por mensajes: que cada cliente reserve solo desde la página del negocio y que el dueño maneje agenda, equipo y cobros en un solo lugar.',
     built: 'Página, enlace y QR propios por negocio, reserva en 4 pasos sin crear cuenta y enlace privado para mover o cancelar el turno. Panel del dueño con agenda por profesional, lista de espera automática, confirmaciones por WhatsApp, avisos push y reportes de ingresos, más un panel para administrar la plataforma y los abonos. Supabase con PostgreSQL, Row Level Security por negocio y una regla que impide turnos superpuestos, con 142 pruebas de base de datos y 52 con Playwright.',
     tech: ['Supabase', 'PostgreSQL', 'JavaScript', 'PWA', 'Cloudflare Pages', 'Playwright'],
-    image: '/projects/turnos-peluqueria.webp', imageAlt: 'Dos pantallas de la app: la elección de día y horario del cliente y el panel del negocio con la agenda del día',
+    image: '/projects/k-len.webp', imageAlt: 'Tres pantallas de K-len en el celular: la página de una barbería, la elección de día y horario, y la agenda del negocio',
     url: 'https://k-len.pages.dev', repo: 'https://github.com/RubenEduardoG/turnos-peluqueria',
   },
   {
