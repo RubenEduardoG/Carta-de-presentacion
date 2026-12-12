@@ -7,6 +7,7 @@ import Services from './components/Services.jsx';
 import Projects from './components/Projects.jsx';
 import Process from './components/Process.jsx';
 import Why from './components/Why.jsx';
+import Testimonials from './components/Testimonials.jsx';
 import Contact from './components/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import ProjectModal from './components/ProjectModal.jsx';
@@ -44,6 +45,7 @@ function App() {
         <Projects />
         <Process />
         <Why />
+        <Testimonials />
         <Contact onStart={start} />
       </main>
       <Footer />

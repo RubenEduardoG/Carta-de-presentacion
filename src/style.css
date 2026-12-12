@@ -133,6 +133,18 @@ h1{font-size:clamp(40px,min(6.3vw,10.5svh),100px);line-height:.9;letter-spacing:
 .why-item h3{font-size:19px;margin:14px 0 8px}
 .why-item p{font-size:14px;line-height:1.65;color:var(--muted)}
 
+/* TESTIMONIOS */
+.testimonials-section{background:#070609}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:46px}
+.testimonial{display:flex;flex-direction:column;padding:28px 26px 24px;border:1px solid #ffffff1f;border-radius:16px;background:#0b090d;transition:border-color .25s}
+.testimonial:hover{border-color:#ff168499}
+.testimonial-mark{color:var(--pink);font-size:54px;line-height:.6;font-weight:900;height:26px}
+.testimonial blockquote{margin:0;flex:1}
+.testimonial blockquote p{font-size:14.5px;line-height:1.7;color:#d6d1d8}
+.testimonial-author{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px;font-size:14px}
+.testimonial-author span{color:var(--muted);font-size:13px}
+.testimonials-note{margin-top:30px;color:var(--muted);font-size:14px;border-left:2px solid var(--pink);padding-left:14px}
+
 /* STACK */
 .stack{margin-top:56px;padding-top:30px;border-top:1px solid var(--line)}
 .stack-title{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--pink-soft)}
@@ -191,6 +203,7 @@ textarea{resize:vertical;min-height:90px}
  .steps{grid-template-columns:repeat(2,1fr)}
  .projects-grid{grid-template-columns:repeat(2,1fr)}
  .why-grid{grid-template-columns:repeat(2,1fr)}
+ .testimonials-grid{grid-template-columns:1fr}
  .contact-panel{grid-template-columns:1fr;gap:34px;padding:40px}
  .navlinks{gap:20px}
 }

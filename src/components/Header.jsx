@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-const LINKS = [['#servicios', 'SERVICIOS'], ['#proyectos', 'PROYECTOS'], ['#proceso', 'PROCESO'], ['#contacto', 'CONTACTO']];
+const LINKS = [['#servicios', 'SERVICIOS'], ['#proyectos', 'PROYECTOS'], ['#proceso', 'PROCESO'], ['#testimonios', 'CLIENTES'], ['#contacto', 'CONTACTO']];
 
 export default function Header({ onStart }) {
   const [open, setOpen] = useState(false);
