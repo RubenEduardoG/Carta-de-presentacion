@@ -43,7 +43,7 @@ export const CATEGORIES = [
  *   video: '/projects/nombre.mp4' → grabación de pantalla corta (opcional; se carga solo al reproducir)
  *   url / repo: enlaces al sitio en vivo y al código (opcionales)
  *   placeholder: true → marca un proyecto de relleno (quitar al cargar uno real)
- * No agregar métricas, testimonios ni resultados que no estén comprobados.
+ * No agregar métricas ni resultados que no estén comprobados (los testimonios aprobados van en TESTIMONIALS).
  */
 export const PROJECTS = [
   {
@@ -145,6 +145,23 @@ export const PROJECTS = [
     tech: ['HTML', 'CSS', 'JavaScript'],
     image: '/projects/dyd-plegados.webp', imageAlt: 'Captura de la portada del sitio de DyD Plegados con una pieza metálica a medida',
     url: 'https://dydplegados.vercel.app/',
+  },
+];
+
+// TESTIMONIOS. Textos aprobados por cada cliente para publicarse con su nombre y el de su negocio.
+// Solo agregar testimonios que el cliente haya aprobado. Los contactos se pasan a pedido, no se publican.
+export const TESTIMONIALS = [
+  {
+    quote: 'Rubén nos armó la web completa de BOSCO Departamentos en GoHighLevel, con las automatizaciones de WhatsApp y seguimiento, conectada a Meta. Cuando GoHighLevel tuvo algún problema, él se encargó de gestionarlo con soporte hasta que quedó resuelto, sin que nosotros tuviéramos que ocuparnos. Además nos dejó un panel de control para ver todo en un solo lugar y un PDF explicando cómo usarlo. Muy responsable y siempre atento. Lo recomiendo.',
+    name: 'Gabriel', business: 'BOSCO Departamentos', place: 'México',
+  },
+  {
+    quote: 'Trabajamos con Rubén en BOSCO Agencia y nos armó todo: la página, las automatizaciones en GoHighLevel y la conexión con Meta para que las consultas entren directo al CRM. Lo que más valoro es que no nos dejó solos: cada vez que hubo un error de la plataforma, lo gestionó con el soporte de GoHighLevel hasta solucionarlo. Nos entregó un dashboard completo para manejarlo nosotros y un manual en PDF. Muy recomendable.',
+    name: 'Daniel', business: 'BOSCO Agencia', place: 'México',
+  },
+  {
+    quote: 'Rubén construyó la web de bnb390 entera en GoHighLevel, con el embudo de ventas, el CRM, las automatizaciones y la conexión con Meta, y la tuvo lista en menos de una semana. Si aparecía algún error de la plataforma, él mismo lo resolvía con el soporte de GoHighLevel. Nos dejó un panel de control para seguir los resultados y un PDF con instrucciones claras para usarlo. Rápido, prolijo y comprometido.',
+    name: 'Aaron', business: 'bnb390', place: 'España',
   },
 ];
 

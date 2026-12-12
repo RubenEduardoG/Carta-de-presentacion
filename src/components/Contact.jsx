@@ -30,7 +30,7 @@ export default function Contact({ onStart }) {
     <section className="block contact-section" id="contacto">
       <div className="contact-panel reveal">
         <div className="contact-copy">
-          <span className="section-kicker">05 / CONTACTO</span>
+          <span className="section-kicker">06 / CONTACTO</span>
           <h2>¿TENÉS UN PROYECTO<br /><em>EN MENTE?</em></h2>
           <p>Contame qué necesitás y veamos cómo podemos llevarlo a la web.</p>
           <div className="actions">
